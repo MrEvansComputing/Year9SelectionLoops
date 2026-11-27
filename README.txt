@@ -1,0 +1,1 @@
+Upload ALL files in this archive to the same GitHub Pages folder. Open index.html for the mission map. Each mission has its own HTML page. Python execution requires access to cdn.jsdelivr.net. Progress uses browser localStorage and retains the previous version key. Keep teacher answers private (not in the published site).
